@@ -3,7 +3,7 @@
 ## Business Question
 **Who are the most valuable customers, and what drives repeat purchases?**
 
-!(dashboard_overview.png)
+![dashboard overview](dashboard_overview.png)
 
 ## Key Findings
 - **1,468 customers, 26,631 orders, 4.36M in sales** (2019), about 2,970 per customer. Sales are after coupon discounts and before tax and delivery.
